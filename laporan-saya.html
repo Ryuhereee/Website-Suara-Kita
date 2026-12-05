@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laporan Saya — SuaraKita</title>
+  <meta name="description" content="SuaraKita — layanan pengaduan dan informasi digital Kota Depok.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%2317375e'/%3E%3Ccircle cx='12' cy='12' r='6' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body data-page="laporan-saya" data-nav="laporan" data-base="../" class="dash">
+  <div class="layout">
+    <aside id="sidebar"></aside>
+    <div class="main">
+      <header id="topbar"></header>
+      <main class="content">
+        <div class="page-head">
+          <div><div class="eyebrow">RIWAYAT LAPORAN</div><h1>Laporan Saya</h1><p>Semua laporan akan Anda akan tersimpan disini.</p></div>
+          <a class="btn-new" href="buat-laporan.html"><i data-icon="plusSquare"></i> Buat laporan</a>
+        </div>
+        <div class="toolbar">
+          <label class="s"><i data-icon="search"></i><input id="qReport" type="search" placeholder="Cari berdasarkan judul atau ID laporan" aria-label="Cari laporan"></label>
+          <select id="fStatus" aria-label="Filter status"><option value="all">Semua status</option><option value="menunggu">Menunggu verifikasi</option><option value="diproses">Dalam proses</option><option value="selesai">Selesai</option></select>
+        </div>
+        <div class="card table-card">
+          <table class="reports">
+            <thead><tr><th>Laporan</th><th>Kategori</th><th>Tanggal</th><th>Status</th><th>Update terakhir</th><th><span class="sr-only">Aksi</span></th></tr></thead>
+            <tbody id="reportRows"></tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="../js/data.js"></script>
+  <script src="../js/components.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

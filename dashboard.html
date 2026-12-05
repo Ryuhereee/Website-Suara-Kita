@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard — SuaraKita</title>
+  <meta name="description" content="SuaraKita — layanan pengaduan dan informasi digital Kota Depok.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%2317375e'/%3E%3Ccircle cx='12' cy='12' r='6' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body data-page="dash-home" data-nav="dashboard" data-base="../" class="dash">
+  <div class="layout">
+    <aside id="sidebar"></aside>
+    <div class="main">
+      <header id="topbar"></header>
+      <main class="content">
+        <div class="page-head">
+          <div><div class="eyebrow">DASHBOARD WARGA</div><h1 id="hello">Halo</h1><p>Pantau laporan dan informasi terbaru di dashboard Warga.</p></div>
+          <a class="btn-new" href="buat-laporan.html"><i data-icon="plusSquare"></i> Buat laporan baru</a>
+        </div>
+        <section class="stat-cards" aria-label="Ringkasan laporan">
+          <div class="stat-card"><span class="ico blue"><i data-icon="fileText"></i></span><div><strong id="statTotal">0</strong><small>Total laporan</small></div></div>
+          <div class="stat-card"><span class="ico orange"><i data-icon="clock"></i></span><div><strong id="statWait">0</strong><small>Menunggu verifikasi</small></div></div>
+          <div class="stat-card"><span class="ico blue"><i data-icon="settings"></i></span><div><strong id="statProc">0</strong><small>Dalam Proses</small></div></div>
+          <div class="stat-card"><span class="ico green"><i data-icon="check"></i></span><div><strong id="statDone">0</strong><small>Selesai</small></div></div>
+        </section>
+        <section class="card recent">
+          <div class="recent-head"><h2>Laporan terbaru</h2><a class="btn-xs" style="padding:7px 16px;font-size:.7rem;font-weight:500" href="laporan-saya.html">Lihat Semua</a></div>
+          <div id="recent"></div>
+        </section>
+        <section class="dash-news">
+          <h2>Informasi &amp; Berita Terbaru Bulan ini</h2>
+          <div class="news-scroll" id="dashNews"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="../js/data.js"></script>
+  <script src="../js/components.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

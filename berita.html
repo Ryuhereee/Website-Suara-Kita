@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Berita & Informasi — SuaraKita</title>
+  <meta name="description" content="SuaraKita — layanan pengaduan dan informasi digital Kota Depok.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%2317375e'/%3E%3Ccircle cx='12' cy='12' r='6' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="berita" data-nav="berita" data-base="">
+  <header id="site-nav"></header>
+
+  <main>
+    <section class="news-hero">
+      <div class="container">
+        <div class="eyebrow-dark">Berita &amp; Informasi</div>
+        <h1>Informasi Terkini<br>Seputar Kota Depok</h1>
+        <p>Dapatkan berita, pengumuman, kegiatan, dan informasi penting lainnya dari SuaraKita.</p>
+      </div>
+    </section>
+    <div class="page-bg" style="padding:0 0 56px">
+      <div class="container">
+        <div class="feature-grid">
+          <article class="featured" id="featured"></article>
+          <div class="side-list" id="sideList"></div>
+        </div>
+        <div class="filter-bar">
+          <div class="chips" role="group" aria-label="Kategori berita">
+            <button class="chip on" data-cat="Semua"><i data-icon="fileText"></i> Semua</button>
+            <button class="chip" data-cat="Pengumuman">Pengumuman</button>
+            <button class="chip" data-cat="Infrastruktur">Infrastruktur</button>
+            <button class="chip" data-cat="Lingkungan">Lingkungan</button>
+            <button class="chip" data-cat="Pelayanan">Pelayanan</button>
+          </div>
+          <label class="search-pill"><i data-icon="search"></i><input id="newsSearch" type="search" placeholder="Cari Berita..." aria-label="Cari berita"></label>
+        </div>
+        <div class="news-grid" id="newsGrid"></div>
+        <div class="pagination" id="pagination"></div>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

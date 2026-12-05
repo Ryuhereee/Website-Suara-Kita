@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profil & Pengaturan — SuaraKita</title>
+  <meta name="description" content="SuaraKita — layanan pengaduan dan informasi digital Kota Depok.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%2317375e'/%3E%3Ccircle cx='12' cy='12' r='6' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body data-page="profil" data-nav="profil" data-base="../" class="dash">
+  <div class="layout">
+    <aside id="sidebar"></aside>
+    <div class="main">
+      <header id="topbar"></header>
+      <main class="content">
+        <div class="page-head"><div><div class="eyebrow">AKUN PENGGUNA</div><h1>Profil &amp; Pengaturan</h1><p>Kelola data akun dan preferensi notifikasi.</p></div></div>
+        <section class="card profile-card">
+          <div class="big-avatar" id="pAvatar">TR<span class="edit"><i data-icon="pen"></i></span></div>
+          <div><h2 id="pName">Nama</h2><span class="em" id="pEmail"></span><span class="verified">Warga Terverifikasi</span></div>
+        </section>
+        <section class="card sec-card">
+          <h2>Informasi Pribadi</h2>
+          <form id="profileForm" class="grid-2" style="gap:12px 40px" onsubmit="return false">
+            <div class="f"><label for="pf-name">Nama lengkap</label><input id="pf-name" name="name" type="text"></div>
+            <div class="f"><label for="pf-phone">No. Telepon</label><input id="pf-phone" name="phone" type="text"></div>
+            <div class="f"><label for="pf-email">Email</label><input id="pf-email" name="email" type="text"></div>
+            <div class="f"><label for="pf-wil">Wilayah</label><input id="pf-wil" name="wilayah" type="text"></div>
+          </form>
+        </section>
+        <div class="bottom-grid">
+          <section class="card sec-card" style="margin:0">
+            <h2>Preferensi Notifikasi</h2>
+            <div id="prefs">
+              <div class="pref"><div><strong>Perubahan status laporan</strong><small>Notifikasi ketika laporan diverifikasi, diproses, atau selesai.</small></div><label class="switch"><input type="checkbox" name="status" checked aria-label="Perubahan status laporan"><span></span></label></div>
+              <div class="pref"><div><strong>Informasi &amp; Berita terbaru</strong><small>Pengumuman pelayanan yang relevan.</small></div><label class="switch"><input type="checkbox" name="news" checked aria-label="Informasi dan berita terbaru"><span></span></label></div>
+            </div>
+          </section>
+          <section class="card sec-card" style="margin:0">
+            <h2>Keamanan Akun</h2>
+            <p class="small-note">Terakhir mengubah kata sandi 3 bulan lalu.</p>
+            <button class="btn-block btn-pw" id="btnPass" type="button">Ubah kata sandi</button>
+            <button class="btn-block btn-out" id="btnLogout" type="button"><i data-icon="logout"></i> Keluar akun</button>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="../js/data.js"></script>
+  <script src="../js/components.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

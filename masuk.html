@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masuk — SuaraKita</title>
+  <meta name="description" content="SuaraKita — layanan pengaduan dan informasi digital Kota Depok.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%2317375e'/%3E%3Ccircle cx='12' cy='12' r='6' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="masuk" data-nav="" data-base="">
+  <main class="auth-page">
+    <div class="auth-wrap">
+      <div class="auth-card">
+        <section class="auth-side" style="background-image:url('assets/img/login-bg.jpg')">
+          <a class="logo light" href="index.html" aria-label="SuaraKita">SuaraKita<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg></a>
+          <h2>Satu Suara,<br>Untuk Depok<br>yang Lebih Baik.</h2>
+          <p>Masuk ke akun SuaraKita untuk membuat Laporan.</p>
+        </section>
+        <section class="auth-form">
+          <h1>Masuk ke SuaraKita</h1>
+          <p class="lead">Silahkan masuk menggunakan akun Anda.</p>
+          <form id="loginForm" novalidate>
+            <div class="form-msg" role="alert"></div>
+            <div class="field" id="f-identity">
+              <label for="identity">Email atau Nomor Telepon</label>
+              <div class="input-icon"><i data-icon="mail"></i><input id="identity" name="identity" type="text" placeholder="Masukkan email atau nomor telepon" autocomplete="username"></div>
+              <div class="err"></div>
+            </div>
+            <div class="field" id="f-password">
+              <label for="password">Kata Sandi</label>
+              <div class="input-icon"><i data-icon="shield"></i><input id="password" name="password" type="password" placeholder="Masukkan kata sandi" autocomplete="current-password"></div>
+              <div class="err"></div>
+            </div>
+            <div class="row-between">
+              <label class="check"><input type="checkbox" name="remember"> Ingat Saya</label>
+              <a class="link-blue" href="#" onclick="SK.toast('Fitur lupa kata sandi memerlukan server.');return false">Lupa Kata Sandi?</a>
+            </div>
+            <button class="btn-submit" type="submit">Masuk</button>
+            <p class="auth-alt">Belum punya akun? <a class="link-blue u" href="daftar.html">Daftar Sekarang</a></p>
+          </form>
+        </section>
+      </div>
+      <a class="auth-back" href="index.html">← Kembali ke Beranda</a>
+    </div>
+  </main>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

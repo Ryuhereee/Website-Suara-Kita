@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lacak Laporan — SuaraKita</title>
+  <meta name="description" content="SuaraKita — layanan pengaduan dan informasi digital Kota Depok.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%2317375e'/%3E%3Ccircle cx='12' cy='12' r='6' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body data-page="dash-lacak" data-nav="lacak" data-base="../" class="dash">
+  <div class="layout">
+    <aside id="sidebar"></aside>
+    <div class="main">
+      <header id="topbar"></header>
+      <main class="content">
+        <div class="page-head">
+          <div><div class="eyebrow">PELACAKAN LAPORAN</div><h1>Pantau perkembangan Laporan</h1><p>Masukkan ID laporan untuk melihat status dan progres terbaru disini!</p></div>
+          <a class="btn-new" href="buat-laporan.html"><i data-icon="plusSquare"></i> Buat laporan</a>
+        </div>
+        <form class="search-wide" id="trackForm" role="search">
+          <label class="sr-only" for="trackInput">ID laporan</label>
+          <input id="trackInput" type="text" placeholder="Contoh: IDL-12345678-001" autocomplete="off">
+          <button type="submit"><i data-icon="search"></i> Lacak</button>
+        </form>
+        <div id="trackResult"></div>
+      </main>
+    </div>
+  </div>
+  <script src="../js/data.js"></script>
+  <script src="../js/components.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

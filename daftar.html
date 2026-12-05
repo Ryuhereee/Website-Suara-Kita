@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daftar — SuaraKita</title>
+  <meta name="description" content="SuaraKita — layanan pengaduan dan informasi digital Kota Depok.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%2317375e'/%3E%3Ccircle cx='12' cy='12' r='6' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="daftar" data-nav="" data-base="">
+  <main class="auth-page">
+    <div class="auth-wrap">
+      <div class="auth-card">
+        <section class="auth-side compact" style="background-image:url('assets/img/daftar-bg.jpg')">
+          <a class="logo light" href="index.html" aria-label="SuaraKita">SuaraKita<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg></a>
+          <h2>Bergabung dengan SuaraKita.</h2>
+          <p>Buat akun sekarang dan mulai sampaikan aspirasi Anda untuk Kota Depok yang lebih baik.</p>
+        </section>
+        <section class="auth-form">
+          <h1>Buat Akun Baru</h1>
+          <p class="lead">Lengkapi data berikut untuk mendaftar di SuaraKita</p>
+          <form id="registerForm" novalidate>
+            <div class="form-msg" role="alert"></div>
+            <div class="field" id="f-name"><label for="name">Nama Lengkap</label>
+              <div class="input-icon"><i data-icon="idCard"></i><input id="name" name="name" type="text" placeholder="Masukkan nama lengkap" autocomplete="name"></div><div class="err"></div></div>
+            <div class="field" id="f-email"><label for="email">Email</label>
+              <div class="input-icon"><i data-icon="mail"></i><input id="email" name="email" type="email" placeholder="Masukkan email" autocomplete="email"></div><div class="err"></div></div>
+            <div class="field" id="f-password"><label for="password">Kata Sandi</label>
+              <div class="input-icon"><i data-icon="lock"></i><input id="password" name="password" type="password" placeholder="Minimal 8 karakter" autocomplete="new-password"></div><div class="err"></div></div>
+            <div class="field" id="f-phone"><label for="phone">Nomor Telepon</label>
+              <div class="input-icon"><i data-icon="phone"></i><input id="phone" name="phone" type="tel" placeholder="Contoh: 0812 3456 7890" autocomplete="tel"></div><div class="err"></div></div>
+            <label class="check" style="font-size:.7rem;margin:10px 0 12px;align-items:flex-start"><input type="checkbox" name="agree"><span>Saya setuju dengan <a class="link-blue" href="#">Syarat &amp; Ketentuan</a> serta <a class="link-blue" href="#">Kebijakan Privasi</a> SuaraKita.</span></label>
+            <button class="btn-submit" type="submit">Daftar</button>
+            <p class="auth-alt">Sudah punya akun? <a class="link-blue u" href="masuk.html">Masuk di sini</a></p>
+          </form>
+        </section>
+      </div>
+      <a class="auth-back" href="index.html">← Kembali ke Beranda</a>
+    </div>
+  </main>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
